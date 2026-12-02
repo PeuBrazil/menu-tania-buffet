@@ -92,7 +92,7 @@ export default function Home() {
     queijo: ["queijo", "catupiry", "requeijao", "gorgonzola", "ricota", "romeu e julieta", "misto"],
     castanha: ["castanha", "nozes", "amendoas", "amendoim", "cajuzinho", "avela"],
     nozes: ["nozes", "castanha", "amendoas"],
-    carne: ["carne", "quibe", "esfiha", "boliviano", "saltenha", "file"],
+    carne: ["carne", "quibe", "esfiha", "boliviano", "saltenha"],
     "doce de leite": ["doce de leite", "churros"],
   };
 
